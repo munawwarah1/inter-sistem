@@ -62,5 +62,5 @@ The Laravel framework is open-sourced software licensed under the [MIT license](
 
 # Laravel Testing Project 
 ![Laravel Tests] 
-(https://github.com/munawwarah1/inter-sistem/actions/workflows/laravel
+(https://github.com/munawwarah1/inter-sistem/insis-app/actions/workflows/laravel
 tests.yml/badge.svg)
